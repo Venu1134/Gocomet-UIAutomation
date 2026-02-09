@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Gocomet UI Automation suite" parallel="tests"
+	thread-count="2">
+	<test name="Gocoment tests">
+		<classes>
+			<class name="runner.TestRunner" />
+		</classes>
+	</test>
+</suite>
